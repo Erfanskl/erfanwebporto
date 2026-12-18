@@ -48,6 +48,11 @@ const courseworkFolders = [
         id: "uts",
         title: "UTS",
         driveUrl: "https://drive.google.com/drive/folders/1s9Cz7YX4GnB5y8BSA2MqLM38pl1_Q7gQ?usp=sharing"
+      },
+      {
+        id: "assignment-06",
+        title: "Assignment 06 - AI Trust and Misinformation: Research-Based Group Presentation",
+        driveUrl: "https://drive.google.com/drive/folders/15HWFIQAQ31kriC7lYn7bWXb2XQvas5C7"
       }
     ]
   }
